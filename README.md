@@ -86,6 +86,7 @@ A curated list of MCP servers, tools, protocols, foundational models, and develo
 
 - **[Synter Video Engine & Social Clipper](https://syntermedia.ai)** - Autonomous video processing engine providing automatic aspect-ratio reframing (`16:9`, `9:16`, `1:1`), Whisper speech-to-text auto-captioning, burned-in subtitles, and brand badge watermarking for TikTok, Reels, and YouTube Shorts.
 - **[Google Veo](https://deepmind.google/technologies/veo/)** - Google DeepMind's cinematic video generation model for high-resolution generative video ads.
+- **[Kling AI](https://kling.ai)** - Generative video, image, and motion-control model family with an official OAuth 2.1 [Model Context Protocol (MCP) server](https://github.com/klingai-tech/claude-plugin) (`https://kling.ai/mcp/plugin`) for programmatic ad creative production, character-locked Element continuity, and storyboarded multi-shot video ads.
 - **[Runway Gen-3 Alpha](https://runwayml.com)** - Multimodal AI video generation platform for commercial creative production and video transformation.
 - **[Luma Dream Machine](https://lumalabs.ai)** - High-speed video generation engine offering realistic camera control and physics simulation.
 
