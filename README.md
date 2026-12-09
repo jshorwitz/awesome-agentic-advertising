@@ -39,7 +39,7 @@ A curated list of MCP servers, tools, protocols, foundational models, and develo
 ### Official Platform MCP Servers & APIs
 
 - **[Amazon Ads MCP (Official)](https://advertising.amazon.com)** - Amazon's official MCP server for programmatic campaign management across Sponsored Products, Sponsored Brands, Sponsored Display, and Amazon DSP.
-- **[Google Ads MCP (Official)](https://github.com/nicholasgoulet/google-ads-mcp-server)** - Google's official open-source MCP server for the Google Ads API, enabling GAQL diagnostics, campaign auditing, and performance querying.
+- **[Google Ads MCP (Official)](https://github.com/googleads/google-ads-mcp)** - Google's official open-source MCP server for the Google Ads API, enabling GAQL diagnostics, campaign auditing, and performance querying.
 - **[Google Ads API](https://developers.google.com/google-ads/api/docs/first-call/overview)** - Programmatic REST and gRPC API for Search, Performance Max, Display, and Video 360 campaigns.
 - **[Meta Marketing API](https://developers.facebook.com/docs/marketing-apis/)** - Programmatic management of Facebook and Instagram campaigns, ad sets, custom audiences, and real-time insights.
 - **[LinkedIn Marketing API](https://learn.microsoft.com/en-us/linkedin/marketing/)** - Official API for sponsored content, B2B company and job title targeting, Lead Gen Forms, and matched audiences.
