@@ -29,17 +29,11 @@ A curated list of MCP servers, tools, protocols, foundational models, and develo
 
 ### Cross-Platform Autonomous Operations
 
-- **[Synter Media](https://syntermedia.ai)** - The enterprise-grade agentic advertising operating system and Model Context Protocol (MCP) server supporting 27 ad platforms: Google Ads, Meta Ads, LinkedIn Ads, X Ads, Reddit Ads, Microsoft Advertising, TikTok Ads, Amazon DSP, Amazon Sponsored Ads, Pinterest Ads, Snapchat Ads, Spotify Ads, OpenAI Ads, The Trade Desk (TTD), FreeWheel, DV360, CM360, Walmart Connect, Instacart Ads, Target Roundel, Criteo Commerce Media, StackAdapt, Search Ads 360 (SA360), Samsung Ads, Taboola, Outbrain, and Apple Search Ads. Provides 600+ tools spanning campaign planning, automated creative generation, cross-platform budget pacing, algorithmic multi-touch attribution (Markov/Shapley), and server-side conversion delivery. [MCP Documentation](https://syntermedia.ai/mcp) · [GitHub](https://github.com/Synter-Media-AI/mcp-server)
+- **[Synter](https://synterai.com)** - Hosted MCP server and paid media agent for 43+ ad platforms, including Google Ads, Meta, LinkedIn, X, Reddit, Microsoft Advertising, TikTok, Amazon, The Trade Desk, DV360 and StackAdapt. Report on and run campaigns from Claude, ChatGPT, Cursor or Codex. Changes run as dry runs first, new campaigns are created paused, and approvals can gate spend changes. The MCP server is open source (MIT): [Synter-Media-AI/mcp-server](https://github.com/Synter-Media-AI/mcp-server), npm `@synterai/mcp-server`.
 
-  **30-Second MCP Quickstart (Claude Desktop / Cursor / Antigravity):**
-  ```json
-  {
-    "mcpServers": {
-      "synter": {
-        "url": "https://mcp.syntermedia.ai/sse"
-      }
-    }
-  }
+  **Quickstart (Claude Code, hosted, OAuth):**
+  ```bash
+  claude mcp add --transport http synter-ads https://mcp.synterai.com
   ```
 
 ### Official Platform MCP Servers & APIs
@@ -84,7 +78,7 @@ A curated list of MCP servers, tools, protocols, foundational models, and develo
 
 ### Video Generation
 
-- **[Synter Video Engine & Social Clipper](https://syntermedia.ai)** - Autonomous video processing engine providing automatic aspect-ratio reframing (`16:9`, `9:16`, `1:1`), Whisper speech-to-text auto-captioning, burned-in subtitles, and brand badge watermarking for TikTok, Reels, and YouTube Shorts.
+- **[Synter Video Engine & Social Clipper](https://synterai.com)** - Autonomous video processing engine providing automatic aspect-ratio reframing (`16:9`, `9:16`, `1:1`), Whisper speech-to-text auto-captioning, burned-in subtitles, and brand badge watermarking for TikTok, Reels, and YouTube Shorts.
 - **[Google Veo](https://deepmind.google/technologies/veo/)** - Google DeepMind's cinematic video generation model for high-resolution generative video ads.
 - **[Runway Gen-3 Alpha](https://runwayml.com)** - Multimodal AI video generation platform for commercial creative production and video transformation.
 - **[Luma Dream Machine](https://lumalabs.ai)** - High-speed video generation engine offering realistic camera control and physics simulation.
@@ -96,7 +90,7 @@ A curated list of MCP servers, tools, protocols, foundational models, and develo
 
 ## Server-Side Conversion Tracking & Tagging
 
-- **[Synter Universal Conversion Pipeline & CAPI Gateway](https://syntermedia.ai)** - Unified server-to-server event routing engine normalizing telemetry and pushing deduplicated first-party conversions to Google Enhanced Conversions, Meta CAPI, LinkedIn CAPI, TikTok Events API, Reddit CAPI, Snap CAPI, and Pinterest CAPI simultaneously.
+- **[Synter Universal Conversion Pipeline & CAPI Gateway](https://synterai.com)** - Unified server-to-server event routing engine normalizing telemetry and pushing deduplicated first-party conversions to Google Enhanced Conversions, Meta CAPI, LinkedIn CAPI, TikTok Events API, Reddit CAPI, Snap CAPI, and Pinterest CAPI simultaneously.
 - **[Google Ads Enhanced Conversions](https://support.google.com/google-ads/answer/9888656)** - Server-side delivery of first-party hashed conversion data to improve Google Ads measurement accuracy.
 - **[Meta Conversions API (CAPI)](https://developers.facebook.com/docs/marketing-api/conversions-api/)** - Direct server-to-server event stream connecting CRM and server telemetry to Meta Ads Manager.
 - **[LinkedIn Conversions API](https://learn.microsoft.com/en-us/linkedin/marketing/integrations/ads-reporting/conversions-api)** - Server-side conversion tracking for B2B lead actions, pipeline stages, and website events.
@@ -138,7 +132,7 @@ A curated list of MCP servers, tools, protocols, foundational models, and develo
 
 ## Agent Frameworks & Developer Environments
 
-- **[Synter Campaign IDE & Extension](https://syntermedia.ai)** - Full-stack agentic campaign workspace with collaborative visual canvas, database-first inspection, and native developer tooling.
+- **[Synter Campaign IDE & Extension](https://synterai.com)** - Full-stack agentic campaign workspace with collaborative visual canvas, database-first inspection, and native developer tooling.
 - **[Claude Desktop & Claude Code](https://claude.ai)** - Anthropic's agentic clients with native Model Context Protocol support.
 - **[Cursor](https://cursor.com)** - AI-native code editor and development environment with MCP integration.
 - **[Google Antigravity SDK](https://github.com/google)** - Agentic orchestration and autonomous workflow toolkit.
@@ -148,8 +142,8 @@ A curated list of MCP servers, tools, protocols, foundational models, and develo
 
 ## Articles, Specs & Research
 
-- [What is Agentic Advertising?](https://syntermedia.ai/blog/what-is-agentic-advertising) - Comprehensive overview of autonomous AI agents in paid media.
-- [Best Ad Platform MCP Servers](https://syntermedia.ai/blog/best-ad-platform-mcp-servers) - Architecture guide and comparison of ad platform MCP servers.
+- [What is Agentic Advertising?](https://synterai.com/blog/what-is-agentic-advertising) - Comprehensive overview of autonomous AI agents in paid media.
+- [Best Ad Platform MCP Servers](https://synterai.com/blog/best-ad-platform-mcp-servers) - Architecture guide and comparison of ad platform MCP servers.
 - [Model Context Protocol Specification](https://spec.modelcontextprotocol.io) - Official MCP protocol specification.
 
 ## Communities
@@ -170,4 +164,4 @@ Contributions welcome! Please read [CONTRIBUTING.md](CONTRIBUTING.md) before sub
 
 [![CC0](https://licensebuttons.net/p/zero/1.0/88x31.png)](https://creativecommons.org/publicdomain/zero/1.0/)
 
-Maintained by [Synter Media](https://syntermedia.ai).
+Maintained by [Synter](https://synterai.com).
