@@ -57,6 +57,7 @@ A curated list of MCP servers, tools, protocols, foundational models, and develo
 - **[Spotify Advertising API](https://developer.spotify.com/)** - Programmatic audio and podcast ad placement and audience targeting.
 - **[The Trade Desk API](https://api.thetradedesk.com/)** - Demand-side platform (DSP) REST API for omnichannel programmatic media, CTV, and Unified ID 2.0 (UID2).
 - **[Apple Search Ads API](https://developer.apple.com/documentation/apple_search_ads)** - Programmatic management of App Store search campaigns, keyword bids, and attribution reporting.
+- **[MCPMails](https://github.com/FlicLabs/mcpmails-mcp)** - Official remote Streamable HTTP MCP server (`https://mcpmails.com/mcp`, 85+ tools) for programmatic physical direct mail advertising (USPS Every Door Direct Mail carrier-route drops, 4x6/6x9 photo postcards, tracked QR landing pages with real-time scan attribution) and custom-domain outreach fleets via Stripe Checkout or HTTP x402 Base USDC.
 
 ## Protocols & Industry Standards
 
