@@ -93,6 +93,7 @@ A curated list of MCP servers, tools, protocols, foundational models, and develo
 
 - **[ElevenLabs](https://elevenlabs.io)** - AI voice synthesis, voice cloning, and audio localization for audio ads, podcast placements, and video voiceovers.
 - **[OpenAI Whisper](https://github.com/openai/whisper)** - General-purpose speech recognition model for generating burned-in ad captions and video subtitle tracks.
+- **[ReMynd](https://remyndai.com)** - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Server-Side Conversion Tracking & Tagging
 
