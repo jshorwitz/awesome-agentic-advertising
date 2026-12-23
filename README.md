@@ -80,6 +80,7 @@ A curated list of MCP servers, tools, protocols, foundational models, and develo
 - **[Google Imagen 4](https://deepmind.google/technologies/imagen/)** - Google DeepMind's image generation model for high-fidelity ad creative and product photorealism.
 - **[FLUX.1](https://blackforestlabs.ai)** - State-of-the-art open weights image generation model suite (Pro, Dev, Schnell) by Black Forest Labs.
 - **[fal.ai](https://fal.ai)** - High-throughput, low-latency generative media cloud inference optimized for programmatic ad creative pipelines.
+- **[MartLLM](https://martllm.com/docs/mcp)** - Hosted MCP server and API over 340+ media models that also reads a product page into structured JSON (name, price, description, up to 12 images) before generation, so creative is produced from the listing rather than a prompt. Each call is quoted and can be capped with `max_cost`.
 - **[ComfyUI](https://github.com/comfyanonymous/ComfyUI)** - Powerful modular node-based graphical interface and API backend for generative image and video workflows.
 
 ### Video Generation
