@@ -88,6 +88,7 @@ A curated list of MCP servers, tools, protocols, foundational models, and develo
 - **[Google Veo](https://deepmind.google/technologies/veo/)** - Google DeepMind's cinematic video generation model for high-resolution generative video ads.
 - **[Runway Gen-3 Alpha](https://runwayml.com)** - Multimodal AI video generation platform for commercial creative production and video transformation.
 - **[Luma Dream Machine](https://lumalabs.ai)** - High-speed video generation engine offering realistic camera control and physics simulation.
+- **[NENE Video](https://nene.video/)** - Browser-based 60fps AI motion-graphics studio with a zero-auth remote Streamable HTTP MCP server (`https://mcp.nene.video/mcp`) for generating launch-video storyboards and HTML/CSS/JS motion snippets.
 
 ### Voice & Audio
 
