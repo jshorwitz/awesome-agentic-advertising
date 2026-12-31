@@ -88,6 +88,7 @@ A curated list of MCP servers, tools, protocols, foundational models, and develo
 - **[Google Veo](https://deepmind.google/technologies/veo/)** - Google DeepMind's cinematic video generation model for high-resolution generative video ads.
 - **[Runway Gen-3 Alpha](https://runwayml.com)** - Multimodal AI video generation platform for commercial creative production and video transformation.
 - **[Luma Dream Machine](https://lumalabs.ai)** - High-speed video generation engine offering realistic camera control and physics simulation.
+- **[AlphaDrama](https://www.getalphadrama.com/ai-commerce-video-studio)** - Product-photo-to-9:16 commerce video ad and multi-episode AI short-drama studio with 80+ commerce templates, packaging text verification, 3-view character sheets, and up to 2K export.
 
 ### Voice & Audio
 
